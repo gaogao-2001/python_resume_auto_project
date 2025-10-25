@@ -1,4 +1,5 @@
 resume_auto_project/                ← リポジトリ / VSCode プロジェクトのルート
+
 │
 ├─ input/                     ← 読み取り用（①）
 │   ├─ resume_template.xlsx         ← ベース履歴書( 厚生省推奨版)
@@ -13,4 +14,5 @@ resume_auto_project/                ← リポジトリ / VSCode プロジェク
 ├─ auto_resume.py                   ← Pythonコード本体
 ├─ requirements.txt                 ← 使用ライブラリ（openpyxlなど）
 └─ README.md                        ← プロジェクト説明 / コメント
+
 
